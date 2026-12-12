@@ -1,0 +1,36 @@
+sku,product_name,collection,size,material,finish,price,currency,image_url,visualizer_url,description
+TV-MAR-1001,Carrara Bianco,Marble,60x60 cm,Porcelain,Polished,1299.00,USD,images/TV-MAR-1001.jpg,visualizers/good.html,"Carrara Bianco porcelain tile, marble effect, 60x60 cm."
+TV-MAR-1002,Statuario Venato,Marble,60x60 cm,Porcelain,Polished,1499.00,USD,images/TV-MAR-1002.jpg,visualizers/good.html,"Statuario Venato porcelain tile, marble effect, 60x60 cm."
+TV-MAR-1003,Calacatta Gold,Marble,60x60 cm,Porcelain,Honed,1699.00,USD,images/TV-MAR-1003.jpg,visualizers/good.html,"Calacatta Gold porcelain tile, marble effect, 60x60 cm."
+TV-MAR-1004,Nero Marquina,Marble,60x60 cm,Porcelain,Polished,1399.00,USD,images/TV-MAR-1004.jpg,visualizers/good.html,"Nero Marquina porcelain tile, marble effect, 60x60 cm."
+TV-MAR-1005,Emperador Dark,Marble,60x60 cm,Porcelain,Honed,1249.00,USD,images/TV-MAR-1005.jpg,visualizers/good.html,"Emperador Dark porcelain tile, marble effect, 60x60 cm."
+TV-MAR-1006,Bianco Lasa,Marble,60x60 cm,Porcelain,Polished,1150.00,USD,images/TV-MAR-1006.jpg,visualizers/good.html,"Bianco Lasa porcelain tile, marble effect, 60x60 cm."
+TV-TRZ-2001,Terrazzo Grigio,Terrazzo,60x60 cm,Porcelain,Matt,899.00,USD,images/TV-TRZ-2001.jpg,visualizers/good.html,"Terrazzo Grigio porcelain tile, terrazzo effect, 60x60 cm."
+TV-TRZ-2002,Terrazzo Avorio,Terrazzo,60x60 cm,Porcelain,Matt,949.00,USD,images/TV-TRZ-2002.jpg,visualizers/good.html,"Terrazzo Avorio porcelain tile, terrazzo effect, 60x60 cm."
+TV-TRZ-2003,Terrazzo Nero,Terrazzo,60x60 cm,Porcelain,Matt,979.00,USD,images/TV-TRZ-2003.jpg,visualizers/good.html,"Terrazzo Nero porcelain tile, terrazzo effect, 60x60 cm."
+TV-TRZ-2004,Terrazzo Rosa,Terrazzo,60x60 cm,Porcelain,Matt,929.00,USD,images/TV-TRZ-2004.jpg,visualizers/good.html,"Terrazzo Rosa porcelain tile, terrazzo effect, 60x60 cm."
+TV-WOD-3001,Oak Natural,Wood,60x60 cm,Porcelain,Brushed,1099.00,USD,images/TV-WOD-3001.jpg,visualizers/good.html,"Oak Natural porcelain tile, wood effect, 60x60 cm."
+TV-WOD-3002,Walnut Smoked,Wood,60x60 cm,Porcelain,Brushed,1199.00,USD,images/TV-WOD-3002.jpg,visualizers/good.html,"Walnut Smoked porcelain tile, wood effect, 60x60 cm."
+TV-WOD-3003,Teak Amber,Wood,60x60 cm,Porcelain,Matt,1149.00,USD,images/TV-WOD-3003.jpg,visualizers/good.html,"Teak Amber porcelain tile, wood effect, 60x60 cm."
+TV-WOD-3004,Ash Nordic,Wood,60x60 cm,Porcelain,Brushed,1049.00,USD,images/TV-WOD-3004.jpg,visualizers/good.html,"Ash Nordic porcelain tile, wood effect, 60x60 cm."
+TV-MAR-1007,Travertine Classico,Marble,60x60 cm,Porcelain,Honed,1180.00,USD,images/TV-MAR-1007.jpg,visualizers/good.html,"Travertine Classico porcelain tile, marble effect, 60x60 cm."
+TV-MAR-1008,Bardiglio Nuvolato,Marble,60x60 cm,Porcelain,Polished,1320.00,USD,images/TV-MAR-1008.jpg,visualizers/good.html,"Bardiglio Nuvolato porcelain tile, marble effect, 60x60 cm."
+TV-TRZ-2005,Terrazzo Verde,Terrazzo,60x60 cm,Porcelain,Matt,899.00,USD,images/TV-TRZ-2005.jpg,visualizers/good.html,"Terrazzo Verde porcelain tile, terrazzo effect, 60x60 cm."
+TV-TRZ-2006,Terrazzo Blu,Terrazzo,60x60 cm,Porcelain,Matt,910.00,USD,images/TV-TRZ-2006.jpg,visualizers/good.html,"Terrazzo Blu porcelain tile, terrazzo effect, 60x60 cm."
+TV-WOD-3005,Iroko Rustic,Wood,60x60 cm,Porcelain,Rustic,1210.00,USD,images/TV-WOD-3005.jpg,visualizers/good.html,"Iroko Rustic porcelain tile, wood effect, 60x60 cm."
+TV-STN-4001,Slate Anthracite,Stone,60x60 cm,Porcelain,Natural,1050.00,USD,images/TV-STN-4001-MASTER.jpg,visualizers/good.html,"Slate Anthracite porcelain tile, stone effect, 60x60 cm."
+TV-STN-4002,Basalt Grey,Stone,60x60 cm,Porcelain,Natural,1080.00,USD,images/TV-STN-4002.jpg,visualizers/broken.html,"Basalt Grey porcelain tile, stone effect, 60x60 cm."
+TV-STN-4003,Limestone Dune,Stone,60x60 cm,Porcelain,Honed,1120.00,USD,images/TV-STN-4003.jpg,visualizers/good.html,"Limestone Dune porcelain tile, stone effect, 60x60 cm."
+TV-CON-5001,Microcement Sand,Concrete,60x60 cm,Porcelain,Matt,780.00,USD,images/TV-CON-5001.gif,visualizers/good.html,"Microcement Sand porcelain tile, concrete effect, 60x60 cm."
+TV-CON-5002,Microcement Ash,Concrete,60x60 cm,Porcelain,Matt,790.00,USD,images/TV-CON-5002.jpg,visualizers/good.html,"Microcement Ash porcelain tile, concrete effect, 60x60 cm."
+TV-CON-5003,Microcement Clay,Concrete,60x60 cm,Porcelain,Matt,800.00,USD,images/TV-CON-5003.jpg,visualizers/good.html,"Microcement Clay porcelain tile, concrete effect, 60x60 cm."
+TV-MAR-1009,Portoro Gold,,60x60 cm,Porcelain,Polished,1340.00,USD,images/TV-MAR-1008.jpg,visualizers/good.html,Portoro gold marble effect porcelain tile.
+TV-MAR-1010,Fantastico Grey,Marble,60x60 cm,Porcelain,Honed,1180.00,USD,images/TV-MAR-1005.jpg,visualizers/good.html,<b>Premium</b> marble look &amp; feel<br/>
+TV-TRZ-2007,Terrazzo Cafe,Terrazzo,60x60 cm,Porcelain,CafÃ© Matt,935.00,USD,images/TV-TRZ-2004.jpg,visualizers/good.html,Warm terrazzo effect for hospitality spaces.
+TV-WOD-3006,Oak Smoked,Wood,60x60 cm,Porcelain,Brushed,TBD,USD,images/TV-WOD-3003.jpg,visualizers/good.html,Smoked oak effect plank tile.
+TV-WOD-3007,Maple Honey,Wood,Large,Porcelain,Matt,1075.00,USD,images/TV-WOD-3004.jpg,visualizers/good.html,Honey maple effect tile.
+TV-CON-5004,Microcement Bone,Concrete,60x60 cm,Porcelain,Matt,810.00,DHS,images/TV-CON-5001.gif,tilesview/room/5004,Bone microcement effect tile.
+TV-STN-4008,Quartzite Silver,Stone,60x60 cm,Porcelain,Natural,-25.00,USD,images/TV-STN-4001-MASTER.jpg,visualizers/good.html,Silver quartzite effect tile.
+TV-STN-4002,Basalt Grey Re-export,Stone,60x60 cm,Porcelain,Natural,99999.00,USD,images/TV-STN-4002.jpg,visualizers/broken.html,Duplicate export of Basalt Grey.
+,,Concrete,60x60 cm,Porcelain,Matt,795.00,USD,images/TV-CON-5003.jpg,visualizers/broken.html,Orphan row with no SKU or name.
+TV-CON-5006,  Microcement Sand  ,Concrete,60x60 cm,Porcelain,  Matt  ,780.00,USD,images/TV-CON-5001.gif,visualizers/broken.html,Whitespace padding from a spreadsheet edit.

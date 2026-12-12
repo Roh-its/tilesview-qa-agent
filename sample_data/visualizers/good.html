@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Tilesview Room Visualizer - Carrara Bianco</title>
+<style>
+  body{margin:0;font-family:Segoe UI,sans-serif;background:#0f172a;color:#e2e8f0}
+  header{padding:14px 22px;background:#111c31;display:flex;gap:14px;align-items:center}
+  .dot{width:10px;height:10px;border-radius:50%;background:#22c55e}
+  main{display:grid;grid-template-columns:1fr 280px;gap:18px;padding:18px 22px}
+  canvas{width:100%;height:540px;background:#1e293b;border-radius:12px;display:block}
+  aside{background:#111c31;border-radius:12px;padding:16px}
+  .swatch{height:90px;border-radius:8px;background:linear-gradient(135deg,#eae6de,#cfcbc5)}
+  button{margin-top:10px;width:100%;padding:10px;border:0;border-radius:8px;
+         background:#0ea5e9;color:#fff;font-weight:600;cursor:pointer}
+</style></head>
+<body>
+<header><span class="dot"></span><b>Tilesview Visualizer</b>
+  <span style="opacity:.6">Room &middot; Living Room &middot; 60x60 cm</span></header>
+<main>
+  <canvas id="stage" width="1100" height="620"></canvas>
+  <aside>
+    <h3 style="margin:0 0 10px">Carrara Bianco</h3>
+    <div class="swatch"></div>
+    <p style="font-size:13px;opacity:.7">Polished porcelain &middot; TV-MAR-1001</p>
+    <button onclick="document.getElementById('stage').style.filter='brightness(1.1)'">
+      Brighten room</button>
+  </aside>
+</main>
+<script>
+  const c = document.getElementById('stage');
+  const ctx = c.getContext('2d');
+  // draw a simple isometric tiled floor so the screenshot looks like a render
+  ctx.fillStyle = '#1e293b'; ctx.fillRect(0, 0, c.width, c.height);
+  const tileW = 90, tileH = 46, rows = 9, cols = 14;
+  for (let r = 0; r < rows; r++) {
+    for (let col = 0; col < cols; col++) {
+      const x = c.width / 2 + (col - r) * tileW / 2 - cols * tileW / 4;
+      const y = 120 + (col + r) * tileH / 2;
+      const shade = 208 + ((r * 7 + col * 11) % 22);
+      ctx.fillStyle = `rgb(${shade},${shade - 4},${shade - 10})`;
+      ctx.beginPath();
+      ctx.moveTo(x, y); ctx.lineTo(x + tileW / 2, y + tileH / 2);
+      ctx.lineTo(x, y + tileH); ctx.lineTo(x - tileW / 2, y + tileH / 2);
+      ctx.closePath(); ctx.fill();
+      ctx.strokeStyle = 'rgba(15,23,42,.35)'; ctx.stroke();
+    }
+  }
+  const gl = document.createElement('canvas').getContext('webgl');
+  window.__visualizer = { ready: true, webgl: !!gl, tiles: rows * cols };
+  console.log('visualizer ready', window.__visualizer);
+</script>
+</body></html>

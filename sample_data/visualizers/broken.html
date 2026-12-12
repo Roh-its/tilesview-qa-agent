@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Tilesview Visualizer - Basalt Grey</title>
+<style>
+  body{margin:0;font-family:Segoe UI,sans-serif;background:#111827;color:#e5e7eb}
+  header{padding:14px 22px;background:#1f2937}
+  main{padding:40px;text-align:center}
+</style></head>
+<body>
+<header><b>Tilesview Visualizer</b></header>
+<main>
+  <h2>Loading room&hellip;</h2>
+  <img src="missing-texture.jpg" alt="room preview" width="320">
+  <div id="stage"></div>
+</main>
+<script>
+  // 1. dependency failed to load
+  VisualizerEngine.init({ room: 'living-room-01', sku: 'TV-STN-4002' });
+</script>
+<script src="assets/three-bundle.js"></script>
+</body></html>

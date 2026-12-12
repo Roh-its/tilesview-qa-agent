@@ -1,0 +1,21 @@
+sku,product_name,collection,size,material,finish,price,currency,image_url,visualizer_url,description
+TV-MAR-7000,Reference Marble 01,Marble,60x60 cm,Porcelain,Polished,700.00,USD,images/TV-MAR-7000.jpg,visualizers/good.html,Reference marble tile for QA baselines.
+TV-TER-7001,Reference Terrazzo 02,Terrazzo,90x90 cm,Porcelain,Matt,737.00,USD,images/TV-TER-7001.jpg,visualizers/good.html,Reference terrazzo tile for QA baselines.
+TV-WOO-7002,Reference Wood 03,Wood,120x120 cm,Porcelain,Honed,774.00,USD,images/TV-WOO-7002.jpg,visualizers/good.html,Reference wood tile for QA baselines.
+TV-STO-7003,Reference Stone 04,Stone,60x60 cm,Porcelain,Brushed,811.00,USD,images/TV-STO-7003.jpg,visualizers/good.html,Reference stone tile for QA baselines.
+TV-CON-7004,Reference Concrete 05,Concrete,90x90 cm,Porcelain,Polished,848.00,USD,images/TV-CON-7004.jpg,visualizers/good.html,Reference concrete tile for QA baselines.
+TV-MAR-7005,Reference Marble 06,Marble,120x120 cm,Porcelain,Matt,885.00,USD,images/TV-MAR-7005.jpg,visualizers/good.html,Reference marble tile for QA baselines.
+TV-TER-7006,Reference Terrazzo 07,Terrazzo,60x60 cm,Porcelain,Honed,922.00,USD,images/TV-TER-7006.jpg,visualizers/good.html,Reference terrazzo tile for QA baselines.
+TV-WOO-7007,Reference Wood 08,Wood,90x90 cm,Porcelain,Brushed,959.00,USD,images/TV-WOO-7007.jpg,visualizers/good.html,Reference wood tile for QA baselines.
+TV-STO-7008,Reference Stone 09,Stone,120x120 cm,Porcelain,Polished,996.00,USD,images/TV-STO-7008.jpg,visualizers/good.html,Reference stone tile for QA baselines.
+TV-CON-7009,Reference Concrete 10,Concrete,60x60 cm,Porcelain,Matt,1033.00,USD,images/TV-CON-7009.jpg,visualizers/good.html,Reference concrete tile for QA baselines.
+TV-MAR-7010,Reference Marble 11,Marble,90x90 cm,Porcelain,Honed,1070.00,USD,images/TV-MAR-7010.jpg,visualizers/good.html,Reference marble tile for QA baselines.
+TV-TER-7011,Reference Terrazzo 12,Terrazzo,120x120 cm,Porcelain,Brushed,1107.00,USD,images/TV-TER-7011.jpg,visualizers/good.html,Reference terrazzo tile for QA baselines.
+TV-WOO-7012,Reference Wood 13,Wood,60x60 cm,Porcelain,Polished,1144.00,USD,images/TV-WOO-7012.jpg,visualizers/good.html,Reference wood tile for QA baselines.
+TV-STO-7013,Reference Stone 14,Stone,90x90 cm,Porcelain,Matt,1181.00,USD,images/TV-STO-7013.jpg,visualizers/good.html,Reference stone tile for QA baselines.
+TV-CON-7014,Reference Concrete 15,Concrete,120x120 cm,Porcelain,Honed,1218.00,USD,images/TV-CON-7014.jpg,visualizers/good.html,Reference concrete tile for QA baselines.
+TV-MAR-7015,Reference Marble 16,Marble,60x60 cm,Porcelain,Brushed,1255.00,USD,images/TV-MAR-7015.jpg,visualizers/good.html,Reference marble tile for QA baselines.
+TV-TER-7016,Reference Terrazzo 17,Terrazzo,90x90 cm,Porcelain,Polished,1292.00,USD,images/TV-TER-7016.jpg,visualizers/good.html,Reference terrazzo tile for QA baselines.
+TV-WOO-7017,Reference Wood 18,Wood,120x120 cm,Porcelain,Matt,1329.00,USD,images/TV-WOO-7017.jpg,visualizers/good.html,Reference wood tile for QA baselines.
+TV-STO-7018,Reference Stone 19,Stone,60x60 cm,Porcelain,Honed,1366.00,USD,images/TV-STO-7018.jpg,visualizers/good.html,Reference stone tile for QA baselines.
+TV-CON-7019,Reference Concrete 20,Concrete,90x90 cm,Porcelain,Brushed,1403.00,USD,images/TV-CON-7019.jpg,visualizers/good.html,Reference concrete tile for QA baselines.

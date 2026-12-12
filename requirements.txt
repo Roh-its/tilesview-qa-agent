@@ -1,0 +1,13 @@
+# Core
+streamlit>=1.40
+pandas>=2.0
+numpy>=1.26
+pillow>=10.0
+
+# Module 4 - AI report (optional at runtime; the app degrades to the
+# deterministic analyst when no key is configured)
+openai>=1.30
+python-dotenv>=1.0
+
+# Module 3 - real browser testing (optional; falls back to HTTP checks)
+playwright>=1.44
