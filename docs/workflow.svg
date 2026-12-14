@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="760" viewBox="0 0 1080 760" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#0e7490"/>
+    </marker>
+    <marker id="arrowSoft" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1080" height="760" fill="#f8fafc"/>
+  <rect x="1" y="1" width="1078" height="758" rx="18" fill="none" stroke="#e2e8f0"/>
+
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#0f172a">How the Tilesview QA Agent works</text>
+  <text x="40" y="70" font-size="13" fill="#475569">One trigger &#8594; four checks &#8594; one score &#8594; one report. The engineer approves; the agent does the checking.</text>
+
+  <!-- inputs -->
+  <g>
+    <rect x="40" y="98" width="320" height="84" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="60" y="126" font-size="14" font-weight="700" fill="#0f172a">Product CSV</text>
+    <text x="60" y="148" font-size="12" fill="#475569">columns matched through an alias map</text>
+    <text x="60" y="167" font-size="11" fill="#64748b">~1 s</text>
+
+    <rect x="380" y="98" width="320" height="84" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="400" y="126" font-size="14" font-weight="700" fill="#0f172a">Image library</text>
+    <text x="400" y="148" font-size="12" fill="#475569">sharp, blurry, blank, corrupt, duplicate</text>
+    <text x="400" y="167" font-size="11" fill="#64748b">~1.5 s per image</text>
+
+    <rect x="720" y="98" width="320" height="84" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="740" y="126" font-size="14" font-weight="700" fill="#0f172a">Visualizer URLs</text>
+    <text x="740" y="148" font-size="12" fill="#475569">real Chromium, or HTTP fallback</text>
+    <text x="740" y="167" font-size="11" fill="#64748b">~2 s per URL</text>
+  </g>
+
+  <line x1="200" y1="182" x2="200" y2="212" stroke="#0e7490" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="540" y1="182" x2="540" y2="212" stroke="#0e7490" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="880" y1="182" x2="880" y2="212" stroke="#0e7490" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- agent core -->
+  <rect x="40" y="215" width="1000" height="232" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="64" y="244" font-size="12" font-weight="700" fill="#0e7490" letter-spacing="1">AGENT CORE &#8212; ONE RUN, FOUR CHECKS</text>
+
+  <g>
+    <rect x="64" y="258" width="225" height="168" rx="10" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text x="82" y="284" font-size="11" font-weight="700" fill="#0e7490">MODULE 1</text>
+    <text x="82" y="308" font-size="15" font-weight="700" fill="#0f172a">SKU Auditor</text>
+    <text x="82" y="332" font-size="12" fill="#334155">15 data rules</text>
+    <text x="82" y="352" font-size="12" fill="#334155">duplicate &#183; blank &#183; price</text>
+    <text x="82" y="372" font-size="12" fill="#334155">placeholder &#183; size &#183; encoding</text>
+    <text x="82" y="400" font-size="11" fill="#64748b">row + column, ready to fix</text>
+  </g>
+
+  <g>
+    <rect x="309" y="258" width="225" height="168" rx="10" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text x="327" y="284" font-size="11" font-weight="700" fill="#0e7490">MODULE 2</text>
+    <text x="327" y="308" font-size="15" font-weight="700" fill="#0f172a">Image Inspector</text>
+    <text x="327" y="332" font-size="12" fill="#334155">Pillow + NumPy, offline</text>
+    <text x="327" y="352" font-size="12" fill="#334155">blur &#183; blank &#183; size</text>
+    <text x="327" y="372" font-size="12" fill="#334155">format &#183; duplicates</text>
+    <text x="327" y="400" font-size="11" fill="#64748b">every verdict has a metric</text>
+  </g>
+
+  <g>
+    <rect x="554" y="258" width="225" height="168" rx="10" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text x="572" y="284" font-size="11" font-weight="700" fill="#0e7490">MODULE 3</text>
+    <text x="572" y="308" font-size="15" font-weight="700" fill="#0f172a">Visualizer Tester</text>
+    <text x="572" y="332" font-size="12" fill="#334155">headless Chromium</text>
+    <text x="572" y="352" font-size="12" fill="#334155">JS errors &#183; failed requests</text>
+    <text x="572" y="372" font-size="12" fill="#334155">canvas &#183; WebGL &#183; screenshot</text>
+    <text x="572" y="400" font-size="11" fill="#64748b">HTTP 200 is not enough</text>
+  </g>
+
+  <g>
+    <rect x="799" y="258" width="225" height="168" rx="10" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text x="817" y="284" font-size="11" font-weight="700" fill="#0e7490">MODULE 4</text>
+    <text x="817" y="308" font-size="15" font-weight="700" fill="#0f172a">AI Report</text>
+    <text x="817" y="332" font-size="12" fill="#334155">summary &#183; root cause</text>
+    <text x="817" y="352" font-size="12" fill="#334155">remediation plan</text>
+    <text x="817" y="372" font-size="12" fill="#334155">owners &#183; effort</text>
+    <text x="817" y="400" font-size="11" fill="#64748b">LLM or deterministic</text>
+  </g>
+
+  <line x1="540" y1="447" x2="540" y2="477" stroke="#0e7490" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- score -->
+  <rect x="250" y="480" width="580" height="82" rx="10" fill="#ffffff" stroke="#0e7490" stroke-width="1.5"/>
+  <text x="270" y="507" font-size="15" font-weight="700" fill="#0f172a">Scoring &#8212; not an opinion</text>
+  <text x="270" y="529" font-size="12" fill="#334155">worst defect per artefact &#183; severity caps prevent hiding behind clean rows</text>
+  <text x="270" y="549" font-size="12" font-weight="700" fill="#0e7490">49/100 &#183; F &#8212; do not deliver &#160;&#8594;&#160; fix, re-run &#8594; 100/100 &#183; A</text>
+
+  <line x1="540" y1="562" x2="540" y2="596" stroke="#0e7490" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- outputs -->
+  <text x="40" y="610" font-size="12" font-weight="700" fill="#0e7490" letter-spacing="1">OUTPUT ARTEFACTS &#8212; runs/&lt;run_id&gt;/</text>
+
+  <g>
+    <rect x="40" y="620" width="230" height="58" rx="9" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="58" y="645" font-size="13" font-weight="700" fill="#0f172a">HTML report</text>
+    <text x="58" y="664" font-size="11" fill="#475569">email / ticket ready</text>
+
+    <rect x="290" y="620" width="230" height="58" rx="9" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="308" y="645" font-size="13" font-weight="700" fill="#0f172a">JSON</text>
+    <text x="308" y="664" font-size="11" fill="#475569">CI gate / re-test</text>
+
+    <rect x="540" y="620" width="230" height="58" rx="9" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="558" y="645" font-size="13" font-weight="700" fill="#0f172a">Markdown</text>
+    <text x="558" y="664" font-size="11" fill="#475569">Jira / Confluence</text>
+
+    <rect x="790" y="620" width="250" height="58" rx="9" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="808" y="645" font-size="13" font-weight="700" fill="#0f172a">CSV triage sheet</text>
+    <text x="808" y="664" font-size="11" fill="#475569">one row per finding</text>
+  </g>
+
+  <!-- human loop -->
+  <rect x="40" y="698" width="1000" height="44" rx="9" fill="#fff7ed" stroke="#fed7aa"/>
+  <text x="60" y="725" font-size="12" fill="#7c2d12"><tspan font-weight="700">HUMAN-IN-THE-LOOP</tspan> &#160;review the report &#8594; fix the data, image or frontend &#8594; run again and compare scores. The agent never edits production data.</text>
+</svg>

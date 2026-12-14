@@ -41,6 +41,10 @@ Then press **Run the demo audit** on the landing page.
 > Presenting it? **`DEMO_CASES.md`** is the answer key: every seeded defect with its CSV
 > line number, the exact score/finding it produces, and a one-line explanation to say out
 > loud. `PRESENTATION.md` is the 15-minute session script.
+>
+> **New to the project? Start with `SYSTEM_GUIDE.md`** — the plain-language explanation of
+> the problem, the workflow, the scoring, and how it qualifies as an autonomous support
+> system (with diagrams). Deployment has its own guide: `DEPLOY.md`.
 
 ### Optional: enable the LLM narrative
 
@@ -212,7 +216,9 @@ tilesview-qa-agent/
 │   ├── images/                sharp, blurry, tiny, blank, corrupt, huge, GIF
 │   └── visualizers/           good.html + broken.html
 ├── tests/test_smoke.py
+├── SYSTEM_GUIDE.md            plain-language guide: workflow, autonomy, deployment
 ├── DEMO_CASES.md              demo answer key: case -> line -> expected result
+├── DEPLOY.md                  GitHub -> Streamlit Cloud walkthrough
 └── PRESENTATION.md            15-minute session script + slide outline
 ```
 

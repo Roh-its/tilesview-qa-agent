@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="380" viewBox="0 0 1080 380" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#0e7490"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1080" height="380" fill="#f8fafc"/>
+  <rect x="1" y="1" width="1078" height="378" rx="18" fill="none" stroke="#e2e8f0"/>
+
+  <text x="40" y="42" font-size="22" font-weight="700" fill="#0f172a">Supervised autonomy, not blind automation</text>
+  <text x="40" y="64" font-size="13" fill="#475569">Level 2: the agent performs every check and writes every report. A person owns the release decision.</text>
+
+  <text x="40" y="92" font-size="11" font-weight="700" fill="#0e7490" letter-spacing="1">AGENT DOES THE WORK</text>
+
+  <g>
+    <rect x="40" y="103" width="180" height="112" rx="10" fill="#ffffff" stroke="#0e7490"/>
+    <text x="58" y="130" font-size="14" font-weight="700" fill="#0f172a">1 &#183; Detect</text>
+    <text x="58" y="152" font-size="11.5" fill="#475569">data, images, browser</text>
+    <text x="58" y="200" font-size="11" font-weight="700" fill="#0e7490">autonomous</text>
+
+    <rect x="245" y="103" width="180" height="112" rx="10" fill="#ffffff" stroke="#0e7490"/>
+    <text x="263" y="130" font-size="14" font-weight="700" fill="#0f172a">2 &#183; Prioritise</text>
+    <text x="263" y="152" font-size="11.5" fill="#475569">severity &#8594; score &#8594; A&#8211;F</text>
+    <text x="263" y="200" font-size="11" font-weight="700" fill="#0e7490">autonomous</text>
+
+    <rect x="450" y="103" width="180" height="112" rx="10" fill="#ffffff" stroke="#f59e0b"/>
+    <text x="468" y="130" font-size="14" font-weight="700" fill="#0f172a">3 &#183; Explain</text>
+    <text x="468" y="152" font-size="11.5" fill="#475569">root cause + evidence</text>
+    <text x="468" y="200" font-size="11" font-weight="700" fill="#b45309">assisted</text>
+
+    <rect x="655" y="103" width="180" height="112" rx="10" fill="#ffffff" stroke="#0e7490"/>
+    <text x="673" y="130" font-size="14" font-weight="700" fill="#0f172a">4 &#183; Recommend</text>
+    <text x="673" y="152" font-size="11.5" fill="#475569">fix order + owner</text>
+    <text x="673" y="200" font-size="11" font-weight="700" fill="#0e7490">recommendation</text>
+
+    <rect x="860" y="103" width="180" height="112" rx="10" fill="#ffffff" stroke="#0e7490"/>
+    <text x="878" y="130" font-size="14" font-weight="700" fill="#0f172a">5 &#183; Verify</text>
+    <text x="878" y="152" font-size="11.5" fill="#475569">re-run, compare scores</text>
+    <text x="878" y="200" font-size="11" font-weight="700" fill="#0e7490">autonomous</text>
+  </g>
+
+  <line x1="222" y1="159" x2="241" y2="159" stroke="#0e7490" stroke-width="1.8" marker-end="url(#a)"/>
+  <line x1="427" y1="159" x2="446" y2="159" stroke="#0e7490" stroke-width="1.8" marker-end="url(#a)"/>
+  <line x1="632" y1="159" x2="651" y2="159" stroke="#0e7490" stroke-width="1.8" marker-end="url(#a)"/>
+  <line x1="837" y1="159" x2="856" y2="159" stroke="#0e7490" stroke-width="1.8" marker-end="url(#a)"/>
+
+  <text x="40" y="252" font-size="11" font-weight="700" fill="#b45309" letter-spacing="1">HUMAN OWNS THE DECISION</text>
+
+  <rect x="40" y="262" width="1000" height="62" rx="10" fill="#fff7ed" stroke="#fed7aa"/>
+  <text x="60" y="287" font-size="12.5" fill="#7c2d12"><tspan font-weight="700">Approve or reject the release</tspan> &#183; fix the data / image / frontend &#183; tune thresholds after the pilot</text>
+  <text x="60" y="308" font-size="11" fill="#9a3412">No auto-editing of production data &#183; no silent deploys &#183; every finding keeps its evidence</text>
+
+  <rect x="40" y="338" width="1000" height="26" rx="6" fill="#ecfeff"/>
+  <text x="58" y="356" font-size="11" fill="#155e75">Next step: gates the pipeline at 85 / no critical (L3 conditional autonomy) once thresholds are tuned on real deliveries.</text>
+</svg>
